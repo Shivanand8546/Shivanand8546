@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/header.webp" width="100%" alt="Shivanand Shukla – Full Stack Developer, DevOps Learner, AI & Vision Enthusiast. Rotating 3D particle globe with orbiting satellites."/>
+  <img src="assets/banner.svg" alt="Shivanand Shukla - AI & Vision" width="100%">
 </p>
 <p align="center">
-  <img src="assets/ticker.svg" width="100%" alt="Open to collaboration. Building dental X-ray AI. Learning Kubernetes. Shipping with Docker and Jenkins."/>
+  <b>Open to collaboration.</b> Building dental X-ray AI · Learning Kubernetes · Shipping with Docker and Jenkins.
 </p>
 
 <p align="center">
