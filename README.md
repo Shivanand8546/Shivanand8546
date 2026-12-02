@@ -30,21 +30,7 @@
 <!-- TODO: replace each "repositories" link above with the exact repo URL -->
 
 <img src="assets/t4.svg" width="100%" alt="04 Activity"/>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=Shivanand8546&hide_border=true&border_radius=0&background=0b0b0b&ring=ffffff&fire=ff4438&currStreakLabel=ffffff&currStreakNum=ffffff&sideLabels=8a8a8a&sideNums=ffffff&dates=4a4a4a" alt="GitHub streak"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shivanand8546&bg_color=050505&color=8a8a8a&line=ffffff&point=ff4438&area=true&area_color=ffffff&hide_border=true" alt="Contribution activity graph"/>
-</p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Shivanand8546/Shivanand8546/output/snake-noir.svg" alt="Contribution snake"/>
-</p>
-
-<!-- Replace everything from the 04 Activity title down to the 05 Credentials title with this -->
-
-<img src="assets/t4.svg" width="100%" alt="04 Activity"/>
-
+<img src="assets/activity-graph.svg" width="100%" alt="Contribution activity graph, last 31 days"/>
 <img src="assets/activity.svg" width="100%" alt="GitHub activity: contribution heatmap, current and longest streak, total contributions"/>
 
 <img src="assets/footer.svg" width="100%" alt="Shivanand Shukla – built with code, chai and curiosity"/>
