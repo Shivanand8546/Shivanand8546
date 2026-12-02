@@ -17,14 +17,14 @@
 <img src="assets/t2.svg" width="100%" alt="02 Stack"/>
 <img src="assets/stack.svg" width="100%" alt="Web: React, Node.js, Express, MongoDB, Django, Flask. DevOps and cloud: Docker, Jenkins, Kubernetes, AWS, Linux, Git. AI and foundations: Python, YOLOv11, Computer Vision, Java, DSA, SQLite."/>
 
-<img src="assets/t3.svg" width="100%" alt="03 Work"/>
+
 
 <!-- 03 Work: replace the old project cards with this -->
 
 <img src="assets/t3.svg" width="100%" alt="03 Work"/>
 
 <img src="assets/det-head.svg" width="100%" alt="YOLOv11 detect: 4 projects found"/>
-<img src="assets/t3.svg" width="100%" alt="03 Work"/>
+
 <p align="center">
   <a href="https://github.com/Shivanand8546?tab=repositories"><img src="assets/det-1.svg" width="49%" alt="Dental X-ray Detection"/></a><a href="https://github.com/Shivanand8546?tab=repositories"><img src="assets/det-2.svg" width="49%" alt="ISP Automation System"/></a>
 </p>
