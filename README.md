@@ -41,23 +41,10 @@
   <img src="https://raw.githubusercontent.com/Shivanand8546/Shivanand8546/output/snake-noir.svg" alt="Contribution snake"/>
 </p>
 
-<details>
-<summary><b>Full metrics (updated daily)</b></summary>
-<br/>
-<p align="center"><img src="metrics.svg" alt="GitHub metrics"/></p>
-</details>
+<!-- Replace everything from the 04 Activity title down to the 05 Credentials title with this -->
 
-<img src="assets/t5.svg" width="100%" alt="05 Credentials"/>
-<img src="assets/ledger.svg" width="100%" alt="Credentials: Cisco CCNA (3 courses), AWS Solutions Architect, AWS AI Practitioner, AWS Cloud Practitioner, Cybersecurity Foundation, Data Analytics Essentials"/>
+<img src="assets/t4.svg" width="100%" alt="04 Activity"/>
 
-<img src="assets/t6.svg" width="100%" alt="06 Contact"/>
-
-<p align="center">Open to collaborations, open-source work and interesting problems.</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/shivnand21"><img src="assets/b-linkedin.svg" height="52" alt="LinkedIn"/></a>
-  <a href="mailto:shivanand2124@gmail.com"><img src="assets/b-email.svg" height="52" alt="Email"/></a>
-  <a href="https://shivanandshukla.me"><img src="assets/b-portfolio.svg" height="52" alt="Portfolio"/></a>
-</p>
+<img src="assets/activity.svg" width="100%" alt="GitHub activity: contribution heatmap, current and longest streak, total contributions"/>
 
 <img src="assets/footer.svg" width="100%" alt="Shivanand Shukla – built with code, chai and curiosity"/>
