@@ -1,4 +1,4 @@
-"""Builds assets/activity.svg (section 04) from your real GitHub contribution data.
+"""Builds assets/activity.svg + assets/activity-graph.svg (section 04, fully static) from your real GitHub contribution data.
 No third-party image services: GitHub API -> one self-contained animated SVG.
 
   GITHUB_TOKEN=... python tools/update_activity.py          # real data
@@ -12,10 +12,10 @@ OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "
 
 SANS = "'Segoe UI','Helvetica Neue',Arial,sans-serif"
 MONO = "'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace"
-PANEL, PANEL2, LINE = "#161b22", "#1c2128", "#30363d"
+BG, LINE = "#0d1117", "#30363d"
 TXT, DIM, C1, C2 = "#e6edf3", "#8b949e", "#e6edf3", "#8b949e"
 ACCENT = "#ff4438"                       # same red as the streak/graph widgets
-LEVELS = ["#21262d", "#3d444d", "#6e7681", "#adb5bd", "#e6edf3"]
+LEVELS = ["#161b22", "#3d444d", "#6e7681", "#adb5bd", "#e6edf3"]
 esc = html.escape
 
 QUERY = """query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{
@@ -24,6 +24,8 @@ LV = {"NONE": 0, "FIRST_QUARTILE": 1, "SECOND_QUARTILE": 2, "THIRD_QUARTILE": 3,
 
 
 def fetch():
+    if not os.environ.get("GITHUB_TOKEN"):
+        sys.exit("GITHUB_TOKEN missing - run this through the GitHub Action, or use --demo for a preview")
     req = urllib.request.Request(
         "https://api.github.com/graphql",
         data=json.dumps({"query": QUERY, "variables": {"u": USER}}).encode(),
@@ -65,19 +67,19 @@ def stats(weeks):
 
 
 def render(data):
-    W, H = 850, 318
+    W = 850
     weeks, total = data if data else ([], 0)
     st = stats(weeks) if data else None
-    px, gx, gy, cs, pitch = 28, 62, 160, 11, 14.4
+    px, gx, gy, cs, pitch = 0, 40, 132, 12, (850 - 40 - 10) / 53
+    H = int(gy + 7 * pitch + 34)
 
     def tile(i, label, num, unit, sub):
-        x, y, w = px + i * 201.5, 28, 189.5
-        return (f'<rect x="{x}" y="{y}" width="{w}" height="94" rx="12" fill="#fff" fill-opacity=".03" stroke="{LINE}"/>'
-                f'<rect x="{x}" y="{y+16}" width="3" height="14" rx="1.5" fill="url(#g)"/>'
-                f'<text x="{x+16}" y="{y+27}" font-family="{MONO}" font-size="10" letter-spacing="2.2" fill="{DIM}">{label}</text>'
-                f'<text x="{x+16}" y="{y+64}" font-family="{SANS}" font-size="34" font-weight="800" fill="{TXT}">{num}'
+        x, y = i * 212.5, 4
+        return (f'<rect x="{x}" y="{y+2}" width="3" height="14" rx="1.5" fill="{C2}"/>'
+                f'<text x="{x+16}" y="{y+13}" font-family="{MONO}" font-size="10" letter-spacing="2.2" fill="{DIM}">{label}</text>'
+                f'<text x="{x+16}" y="{y+52}" font-family="{SANS}" font-size="34" font-weight="800" fill="{TXT}">{num}'
                 f'<tspan font-size="13" font-weight="500" fill="{DIM}" dx="6">{unit}</tspan></text>'
-                f'<text x="{x+16}" y="{y+83}" font-family="{SANS}" font-size="12" fill="{DIM}">{sub}</text>')
+                f'<text x="{x+16}" y="{y+72}" font-family="{SANS}" font-size="12" fill="{DIM}">{sub}</text>')
 
     if st:
         fm = lambda d: d.strftime("%b %d").replace(" 0", " ")
@@ -99,12 +101,9 @@ def render(data):
                 today = d == st["last"]
             elif weeks:
                 continue
-            cells += f'<rect x="{x:.1f}" y="{y:.1f}" width="{cs}" height="{cs}" rx="2.6" fill="{LEVELS[lvl]}"/>'
-            clip += f'<rect x="{x:.1f}" y="{y:.1f}" width="{cs}" height="{cs}" rx="2.6"/>'
+            cells += f'<rect x="{x:.1f}" y="{y:.1f}" width="{cs}" height="{cs}" rx="3" fill="{LEVELS[lvl]}"/>'
             if today:
-                cells += (f'<rect x="{x-1.5:.1f}" y="{y-1.5:.1f}" width="{cs+3}" height="{cs+3}" rx="4" fill="none" stroke="{ACCENT}" stroke-width="1.5">'
-                          f'<animate attributeName="stroke-opacity" values="1;.15;1" dur="1.6s" repeatCount="indefinite"/></rect>'
-                          f'<rect x="{x:.1f}" y="{y:.1f}" width="{cs}" height="{cs}" rx="2.6" fill="{ACCENT}" fill-opacity=".9"/>')
+                cells += f'<rect x="{x:.1f}" y="{y:.1f}" width="{cs}" height="{cs}" rx="3" fill="{ACCENT}"/>'
         if weeks and weeks[c]:
             d0 = weeks[c][0][0]
             if d0.day <= 7 and d0.month != last_m and c <= ncols - 3:
@@ -114,36 +113,63 @@ def render(data):
     daylab = "".join(f'<text x="{gx-10}" y="{gy + r*pitch + 9.5}" text-anchor="end" font-family="{MONO}" font-size="9.5" letter-spacing="1" fill="{DIM}">{t}</text>'
                      for r, t in [(1, "MON"), (3, "WED"), (5, "FRI")])
 
-    lx = px + 34
+    lx = 40
     legend = (f'<text x="{lx}" y="{gy+7*pitch+27}" font-family="{MONO}" font-size="9.5" letter-spacing="1.5" fill="{DIM}">LESS</text>'
-              + "".join(f'<rect x="{lx+36+i*16}" y="{gy+7*pitch+18}" width="11" height="11" rx="2.6" fill="{LEVELS[i]}"/>' for i in range(5))
+              + "".join(f'<rect x="{lx+36+i*16}" y="{gy+7*pitch+18}" width="12" height="12" rx="3" fill="{LEVELS[i]}"/>' for i in range(5))
               + f'<text x="{lx+36+5*16+6}" y="{gy+7*pitch+27}" font-family="{MONO}" font-size="9.5" letter-spacing="1.5" fill="{DIM}">MORE</text>')
     upd = (st["last"].isoformat() if st else "pending first run")
     mtxt = f"@{USER.upper()} · UPDATED {upd}"
-    meta = (f'<circle cx="{W-px-len(mtxt)*7.55-12:.1f}" cy="{gy+7*pitch+23.5}" r="3" fill="{ACCENT}"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>'
-            f'<text x="{W-px}" y="{gy+7*pitch+27}" text-anchor="end" font-family="{MONO}" font-size="9.5" letter-spacing="1.5" fill="{DIM}">{esc(mtxt)}</text>')
+    meta = (f'<circle cx="{W-8-len(mtxt)*7.55-12:.1f}" cy="{gy+7*pitch+23.5}" r="3" fill="{ACCENT}"/>'
+            f'<text x="{W-8}" y="{gy+7*pitch+27}" text-anchor="end" font-family="{MONO}" font-size="9.5" letter-spacing="1.5" fill="{DIM}">{esc(mtxt)}</text>')
 
-    defs = (f'<linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="{C1}"/><stop offset="1" stop-color="{C2}"/></linearGradient>'
-            f'<linearGradient id="pg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="{PANEL2}"/><stop offset="1" stop-color="{PANEL}"/></linearGradient>'
-            f'<radialGradient id="gl" cx=".92" cy=".04" r=".7"><stop offset="0" stop-color="{C1}" stop-opacity=".16"/><stop offset="1" stop-color="{C1}" stop-opacity="0"/></radialGradient>'
-            f'<linearGradient id="bd" x1="0" x2="1"><stop offset="0" stop-color="{C1}" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="{C1}" stop-opacity="0"/></linearGradient>'
-            f'<clipPath id="cl">{clip}</clipPath>')
-    sweep = (f'<g clip-path="url(#cl)"><rect x="{gx-120}" y="{gy-4}" width="120" height="{7*pitch+8}" fill="url(#bd)" opacity=".5">'
-             f'<animate attributeName="x" values="{gx-120};{gx+gw}" dur="5.5s" repeatCount="indefinite"/></rect></g>')
-    body = (f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="16" fill="url(#pg)" stroke="{LINE}"/>'
-            f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="16" fill="url(#gl)"/>'
-            f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="15.5" fill="none" stroke="url(#g)" stroke-width="1.6" pathLength="1000" stroke-dasharray="90 910">'
-            f'<animate attributeName="stroke-dashoffset" from="0" to="-1000" dur="7s" repeatCount="indefinite"/></rect>'
-            f'{tiles}{months}{daylab}{cells}{sweep}{legend}{meta}')
+    defs = f'<linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="{C1}"/><stop offset="1" stop-color="{C2}"/></linearGradient>'
+    body = (f'<rect width="{W}" height="{H}" fill="{BG}"/>'
+            f'{tiles}{months}{daylab}{cells}{legend}{meta}')
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
             f'aria-label="GitHub activity for {USER}: contribution heatmap, streaks and totals for the last 12 months">'
             f'<defs>{defs}</defs>{body}</svg>')
+
+
+def graph(data):
+    """Static line graph of the last 31 days - same look as the old activity-graph widget."""
+    W, H = 850, 260
+    L, R, T, B = 40, 16, 58, 40
+    days = [d for w in data[0] for d in w][-31:] if data else []
+    GREY = "#8a8a8a"
+    top = max([n for _, n, _ in days] + [4]) if days else 4
+    step = 1 if top <= 5 else (2 if top <= 12 else (5 if top <= 30 else 10))
+    top = -(-top // step) * step
+    pw, ph = W - L - R, H - T - B
+    X = lambda i: L + (pw * i / (len(days) - 1) if len(days) > 1 else 0)
+    Y = lambda v: T + ph - ph * v / top
+    grid = ""
+    for v in range(0, top + 1, step):
+        grid += (f'<line x1="{L}" y1="{Y(v):.1f}" x2="{W-R}" y2="{Y(v):.1f}" stroke="{LINE}" stroke-dasharray="2 5"/>'
+                 f'<text x="{L-12}" y="{Y(v)+4:.1f}" text-anchor="end" font-family="{MONO}" font-size="10" fill="{GREY}">{v}</text>')
+    pts = [(X(i), Y(n)) for i, (_, n, _) in enumerate(days)]
+    line = area = dots = xl = ""
+    if pts:
+        poly = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
+        area = f'<polygon points="{L},{Y(0):.1f} {poly} {pts[-1][0]:.1f},{Y(0):.1f}" fill="#fff" fill-opacity=".08"/>'
+        line = f'<polyline points="{poly}" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>'
+        dots = "".join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" fill="{ACCENT}"/>' for x, y in pts)
+        for i in range(0, len(days), 5):
+            xl += f'<text x="{X(i):.1f}" y="{H-16}" text-anchor="{"end" if i == len(days) - 1 else "middle"}" font-family="{MONO}" font-size="10" fill="{GREY}">{days[i][0].strftime("%b %d").replace(" 0", " ")}</text>'
+    else:
+        grid += f'<text x="{W/2}" y="{T+ph/2}" text-anchor="middle" font-family="{MONO}" font-size="12" letter-spacing="2" fill="{GREY}">SYNCING WITH GITHUB…</text>'
+    title = (f'<text x="0" y="30" font-family="{MONO}" font-size="11" letter-spacing="3" fill="{TXT}">CONTRIBUTION ACTIVITY</text>'
+             f'<text x="{W-R}" y="30" text-anchor="end" font-family="{MONO}" font-size="10" letter-spacing="2" fill="{GREY}">LAST 31 DAYS</text>')
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
+            f'aria-label="Contribution activity graph for the last 31 days">'
+            f'<rect width="{W}" height="{H}" fill="{BG}"/>{title}{grid}{area}{line}{dots}{xl}</svg>')
 
 
 if __name__ == "__main__":
     if "--empty" in sys.argv: data = None
     elif "--demo" in sys.argv: data = demo()
     else: data = fetch()
-    out = sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else OUT
-    open(out, "w", encoding="utf-8").write(render(data))
-    print("wrote", os.path.abspath(out))
+    d = sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else os.path.dirname(OUT)
+    for name, fn in [("activity.svg", render), ("activity-graph.svg", graph)]:
+        path = os.path.join(d, name)
+        open(path, "w", encoding="utf-8").write(fn(data))
+        print("wrote", os.path.abspath(path))
