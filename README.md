@@ -12,7 +12,7 @@
 </p>
 
 <img src="assets/t1.svg" width="100%" alt="01 About"/>
-<img src="assets/about.svg" width="100%" alt="I build things end to end. B.Tech CSE student at KIET. Now: dental X-ray AI with YOLOv11 and SAM. Next: Kubernetes and AWS architecture. Focus: full stack, DevOps, computer vision."/>
+<img src="assets/about.svg" width="100%" alt="Building software, end to end. Computer Science student focused on full stack development, DevOps and computer vision. Now: dental X-ray AI with YOLOv11 and SAM. Next: Kubernetes and AWS architecture. Focus: full stack, DevOps, computer vision."/>
 
 <img src="assets/t2.svg" width="100%" alt="02 Stack"/>
 <img src="assets/stack.svg" width="100%" alt="Web: React, Node.js, Express, MongoDB, Django, Flask. DevOps and cloud: Docker, Jenkins, Kubernetes, AWS, Linux, Git. AI and foundations: Python, YOLOv11, Computer Vision, Java, DSA, SQLite."/>
@@ -32,7 +32,7 @@
 <img src="assets/t4.svg" width="100%" alt="04 Activity"/>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app?user=Shivanand8546&hide_border=true&border_radius=0&background=0b0b0b&ring=ffffff&fire=ff4438&currStreakLabel=ffffff&currStreakNum=ffffff&sideLabels=8a8a8a&sideNums=ffffff&dates=4a4a4a" alt="GitHub streak"/>
+  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=Shivanand8546&hide_border=true&border_radius=0&background=0b0b0b&ring=ffffff&fire=ff4438&currStreakLabel=ffffff&currStreakNum=ffffff&sideLabels=8a8a8a&sideNums=ffffff&dates=4a4a4a" alt="GitHub streak"/>
 </p>
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shivanand8546&bg_color=050505&color=8a8a8a&line=ffffff&point=ff4438&area=true&area_color=ffffff&hide_border=true" alt="Contribution activity graph"/>
