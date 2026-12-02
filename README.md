@@ -14,10 +14,7 @@
 <img src="assets/t1.svg" width="100%" alt="01 About"/>
 <img src="assets/about.svg" width="100%" alt="Building software, end to end. Computer Science student focused on full stack development, DevOps and computer vision. Now: dental X-ray AI with YOLOv11 and SAM. Next: Kubernetes and AWS architecture. Focus: full stack, DevOps, computer vision."/>
 
-<img src="assets/t2.svg" width="100%" alt="02 Stack"/>
-<img src="assets/stack.svg" width="100%" alt="Web: React, Node.js, Express, MongoDB, Django, Flask. DevOps and cloud: Docker, Jenkins, Kubernetes, AWS, Linux, Git. AI and foundations: Python, YOLOv11, Computer Vision, Java, DSA, SQLite."/>
 <img src="assets/stack-metro.svg" width="100%" alt="Stack as a metro map: web, AI and DevOps lines"/>
-
 
 <!-- 03 Work: replace the old project cards with this -->
 
