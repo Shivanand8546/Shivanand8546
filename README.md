@@ -21,8 +21,8 @@
 
 <!-- 03 Work: replace the old project cards with this -->
 
-<img src="assets/t3.svg" width="100%" alt="03 Work"/>
 
+<img src="assets/t3.svg" width="100%" alt="03 Work"/>
 <img src="assets/det-head.svg" width="100%" alt="YOLOv11 detect: 4 projects found"/>
 
 <p align="center">
