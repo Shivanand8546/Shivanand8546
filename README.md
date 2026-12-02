@@ -16,7 +16,7 @@
 
 <img src="assets/t2.svg" width="100%" alt="02 Stack"/>
 <img src="assets/stack.svg" width="100%" alt="Web: React, Node.js, Express, MongoDB, Django, Flask. DevOps and cloud: Docker, Jenkins, Kubernetes, AWS, Linux, Git. AI and foundations: Python, YOLOv11, Computer Vision, Java, DSA, SQLite."/>
-
+<img src="assets/stack-metro.svg" width="100%" alt="Stack as a metro map: web, AI and DevOps lines"/>
 
 
 <!-- 03 Work: replace the old project cards with this -->
