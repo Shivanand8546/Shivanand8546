@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="100%" role="img" aria-label="Certifications of Shivanand Shukla: AWS, Redis, AMD, Palo Alto Networks, Cisco Python" xmlns:c2pa="http://c2pa.org/manifest">
+<style>
+.in{animation:rise 1.2s cubic-bezier(.22,.8,.24,1) both}
+@keyframes rise{from{opacity:0;transform:translate(var(--x,0),10px)}to{opacity:1}}
+.chase{fill:none;stroke-width:1.4;stroke-linecap:round;stroke-dasharray:14 86;animation:chase 10s linear infinite}
+@keyframes chase{to{stroke-dashoffset:-100}}
+.br{animation:pulse 6s ease-in-out infinite;stroke-opacity:.3}
+@keyframes pulse{50%{stroke-opacity:.6}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#fff" fill-opacity=".07"/></pattern>
+<linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".035"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="g1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="700" y2="0" spreadMethod="repeat">
+<stop offset="0" stop-color="#c9d1d9"/><stop offset=".35" stop-color="#c9d1d9"/><stop offset=".5" stop-color="#fff"/><stop offset=".65" stop-color="#c9d1d9"/><stop offset="1" stop-color="#c9d1d9"/>
+<animateTransform attributeName="gradientTransform" type="translate" from="-700 0" to="700 0" dur="12s" repeatCount="indefinite"/></linearGradient>
+</defs>
+<rect width="1200" height="580" fill="#0d1117"/>
+<rect width="1200" height="580" fill="url(#dots)"/>
+<g class="br" fill="none" stroke="#fff" stroke-width="1"><path d="M20 38 V16 H42"/><path d="M1180 38 V16 H1158"/><path d="M20 542 V564 H42"/><path d="M1180 542 V564 H1158"/></g>
+<g class="in" style="animation-delay:.1s">
+<rect x="42" y="46" width="7" height="7" fill="#ff4d3d"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></rect>
+<text x="60" y="54" fill="#8b949e" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" letter-spacing="5">CREDENTIALS</text></g>
+<text class="in" style="animation-delay:.25s" x="40" y="118" fill="url(#g1)" font-family="'Brush Script MT','Snell Roundhand','Segoe Script','Lucida Handwriting','Apple Chancery','URW Chancery L','Z003',cursive" font-style="italic" font-size="68" letter-spacing="1">Certifications</text>
+<g class="in" style="animation-delay:.4s" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" text-anchor="end">
+<text x="1160" y="100" fill="#e6edf3" font-family="'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="46" font-weight="200" letter-spacing="2">08</text>
+<text x="1160" y="120" fill="#8b949e" font-size="10.5" letter-spacing="4">CERTIFICATES</text></g>
+<rect x="40" y="136" width="1120" height="1" fill="#30363d"/><rect x="40" y="135.5" width="56" height="2" fill="#ff4d3d"><animate attributeName="x" values="40;1104;40" dur="12s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></rect>
+<g class="in" style="animation-delay:0.50s" transform="translate(40 150)"><g>
+<rect width="270" height="170" rx="10" fill="#161b22" stroke="#30363d"/>
+<rect x="1" y="1" width="268" height="168" rx="9" fill="url(#shade)"/>
+<rect class="chase" width="270" height="170" rx="10" pathLength="100" stroke="#ff9900" style="animation-delay:-0.0s"/>
+<rect x="18" y="18" width="38" height="38" rx="8" fill="#ff9900" fill-opacity=".12" stroke="#ff9900" stroke-opacity=".6"/>
+<text x="37" y="41" text-anchor="middle" fill="#ff9900" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="11" font-weight="700">AWS</text>
+<text x="66" y="33" fill="#8b949e" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="9.5" letter-spacing="1.6">AMAZON WEB SERVICES</text>
+<rect x="66" y="40" width="54" height="16" rx="3" fill="none" stroke="#30363d"/>
+<text x="93" y="51.5" text-anchor="middle" fill="#ff9900" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="8.5" letter-spacing="1.5">CLOUD</text>
+<text x="18" y="92" fill="#e6edf3" font-family="'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="700">Solutions Architect</text>
+<text x="18" y="111" fill="#8b949e" font-family="'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12">Associate · AWS Certified</text>
+<rect x="18" y="124" width="234" height="1" fill="#30363d"/>
+<circle cx="22" cy="141" r="3" fill="#3fb950"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<text x="32" y="144" fill="#c9d1d9" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="9.5" letter-spacing="1">ISSUED  01 MAY 2026  →  2029</text>
+<text x="18" y="159" fill="#6e7681" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="9.5" letter-spacing="1">ID  093148cb…f3f1</text>
+</g></g><g class="in" style="animation-delay:0.61s" transform="translate(330 150)"><g>
+<rect width="270" height="170" rx="10" fill="#161b22" stroke="#30363d"/>
+<rect x="1" y="1" width="268" height="168" rx="9" fill="url(#shade)"/>
+<rect class="chase" width="270" height="170" rx="10" pathLength="100" stroke="#ff9900" style="animation-delay:-1.3s"/>
+<rect x="18" y="18" width="38" height="38" rx="8" fill="#ff9900" fill-opacity=".12" stroke="#ff9900" stroke-opacity=".6"/>
+<text x="37" y="41" text-anchor="middle" fill="#ff9900" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="11" font-weight="700">AWS</text>
+<text x="66" y="33" fill="#8b949e" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="9.5" letter-spacing="1.6">AMAZON WEB SERVICES</text>
+<rect x="66" y="40" width="32" height="16" rx="3" fill="none" stroke="#30363d"/>
+<text x="82" y="51.5" text-anchor="middle" fill="#ff9900" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="8.5" letter-spacing="1.5">AI</text>
+<text x="18" y="92" fill="#e6edf3" font-family="'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="700">AI Practitioner</text>
+<text x="18" y="111" fill="#8b949e" font-family="'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12">AWS Certified</text>
+<rect x="18" y="124" width="234" height="1" fill="#30363d"/>
+<circle cx="22" cy="141" r="3" fill="#3fb950"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<text x="32" y="144" fill="#c9d1d9" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="9.5" letter-spacing="1">ISSUED  02 MAY 2026  →  2029</text>
+<text x="18" y="159" fill="#6e7681" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="9.5" letter-spacing="1">ID  3389af2b…f91b</text>
+</g></g><g class="in" style="animation-delay:0.72s" transform="translate(620 150)"><g>
+<rect width="270" height="170" rx="10" fill="#161b22" stroke="#30363d"/>
+<rect x="1" y="1" width="268" height="168" rx="9" fill="url(#shade)"/>
+<rect class="chase" width="270" height="170" rx="10" pathLength="100" stroke="#ff9900" style="animation-delay:-2.6s"/>
+<rect x="18" y="18" width="38" height="38" rx="8" fill="#ff9900" fill-opacity=".12" stroke="#ff9900" stroke-opacity=".6"/>
+<text x="37" y="41" text-anchor="middle" fill="#ff9900" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="11" font-weight="700">AWS</text>
+<text x="66" y="33" fill="#8b949e" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="9.5" letter-spacing="1.6">AMAZON WEB SERVICES</text>
+<rect x="66" y="40" width="54" height="16" rx="3" fill="none" stroke="#30363d"/>
+<text x="93" y="51.5" text-anchor="middle" fill="#ff9900" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="8.5" letter-spacing="1.5">CLOUD</text>
+<text x="18" y="92" fill="#e6edf3" font-family="'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="700">Cloud Practitioner</text>
+<text x="18" y="111" fill="#8b949e" font-family="'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12">AWS Certified</text>
+<rect x="18" y="124" width="234" height="1" fill="#30363d"/>
+<circle cx="22" cy="141" r="3" fill="#3fb950"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<text x="32" y="144" fill="#c9d1d9" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="9.5" letter-spacing="1">ISSUED  16 APR 2026  →  2029</text>
+<text x="18" y="159" fill="#6e7681" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="9.5" letter-spacing="1">ID  2f057dab…93c4</text>
+</g></g><g class="in" style="animation-delay:0.83s" transform="translate(910 150)"><g>
+<rect width="270" height="170" rx="10" fill="#161b22" stroke="#30363d"/>
+<rect x="1" y="1" width="268" height="168" rx="9" fill="url(#shade)"/>
+<rect class="chase" width="270" height="170" rx="10" pathLength="100" stroke="#ff4438" style="animation-delay:-3.9s"/>
+<rect x="18" y="18" width="38" height="38" rx="8" fill="#ff4438" fill-opacity=".12" stroke="#ff4438" stroke-opacity=".6"/>
+<text x="37" y="41" text-anchor="middle" fill="#ff4438" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700">RD</text>
+<text x="66" y="33" fill="#8b949e" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="9.5" letter-spacing="1.6">REDIS</text>
+<rect x="66" y="40" width="76" height="16" rx="3" fill="none" stroke="#30363d"/>
+<text x="104" y="51.5" text-anchor="middle" fill="#ff4438" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="8.5" letter-spacing="1.5">DATABASE</text>
+<text x="18" y="92" fill="#e6edf3" font-family="'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="700">Associate Developer</text>
+<text x="18" y="111" fill="#8b949e" font-family="'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12">Global Certification</text>
+<rect x="18" y="124" width="234" height="1" fill="#30363d"/>
+<circle cx="22" cy="141" r="3" fill="#3fb950"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<text x="32" y="144" fill="#c9d1d9" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="9.5" letter-spacing="1">ISSUED  23 AUG 2026</text>
+<text x="18" y="159" fill="#6e7681" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="9.5" letter-spacing="1">LICENSE  192192406</text>
+</g></g><g class="in" style="animation-delay:0.94s" transform="translate(40 340)"><g>
+<rect width="270" height="170" rx="10" fill="#161b22" stroke="#30363d"/>
+<rect x="1" y="1" width="268" height="168" rx="9" fill="url(#shade)"/>
+<rect class="chase" width="270" height="170" rx="10" pathLength="100" stroke="#ed1c24" style="animation-delay:-5.2s"/>
+<rect x="18" y="18" width="38" height="38" rx="8" fill="#ed1c24" fill-opacity=".12" stroke="#ed1c24" stroke-opacity=".6"/>
+<text x="37" y="41" text-anchor="middle" fill="#ed1c24" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="11" font-weight="700">AMD</text>
+<text x="66" y="33" fill="#8b949e" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="9.5" letter-spacing="1.6">AMD × HACKINGLY</text>
+<rect x="66" y="40" width="32" height="16" rx="3" fill="none" stroke="#30363d"/>
+<text x="82" y="51.5" text-anchor="middle" fill="#ed1c24" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="8.5" letter-spacing="1.5">AI</text>
+<text x="18" y="92" fill="#e6edf3" font-family="'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="700">AI Academy</text>
+<text x="18" y="111" fill="#8b949e" font-family="'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12">Certification Program</text>
+<rect x="18" y="124" width="234" height="1" fill="#30363d"/>
+<circle cx="22" cy="141" r="3" fill="#3fb950"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<text x="32" y="144" fill="#c9d1d9" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="9.5" letter-spacing="1">CERTIFICATE OF COMPLETION</text>
+<text x="18" y="159" fill="#6e7681" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="9.5" letter-spacing="1">ID  HEEPT26-000779</text>
+</g></g><g class="in" style="animation-delay:1.05s" transform="translate(330 340)"><g>
+<rect width="270" height="170" rx="10" fill="#161b22" stroke="#30363d"/>
+<rect x="1" y="1" width="268" height="168" rx="9" fill="url(#shade)"/>
+<rect class="chase" width="270" height="170" rx="10" pathLength="100" stroke="#fa582d" style="animation-delay:-6.5s"/>
+<rect x="18" y="18" width="38" height="38" rx="8" fill="#fa582d" fill-opacity=".12" stroke="#fa582d" stroke-opacity=".6"/>
+<text x="37" y="41" text-anchor="middle" fill="#fa582d" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700">PA</text>
+<text x="66" y="33" fill="#8b949e" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="9.5" letter-spacing="1.6">PALO ALTO NETWORKS</text>
+<rect x="66" y="40" width="76" height="16" rx="3" fill="none" stroke="#30363d"/>
+<text x="104" y="51.5" text-anchor="middle" fill="#fa582d" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="8.5" letter-spacing="1.5">SECURITY</text>
+<text x="18" y="92" fill="#e6edf3" font-family="'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="700">Cybersecurity Foundation</text>
+<text x="18" y="111" fill="#8b949e" font-family="'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12">Student Certificate</text>
+<rect x="18" y="124" width="234" height="1" fill="#30363d"/>
+<circle cx="22" cy="141" r="3" fill="#3fb950"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<text x="32" y="144" fill="#c9d1d9" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="9.5" letter-spacing="1">ISSUED  19 AUG 2025</text>
+<text x="18" y="159" fill="#6e7681" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="9.5" letter-spacing="1">ID  uMR7YmV6AI</text>
+</g></g><g class="in" style="animation-delay:1.16s" transform="translate(620 340)"><g>
+<rect width="270" height="170" rx="10" fill="#161b22" stroke="#30363d"/>
+<rect x="1" y="1" width="268" height="168" rx="9" fill="url(#shade)"/>
+<rect class="chase" width="270" height="170" rx="10" pathLength="100" stroke="#1ba0d7" style="animation-delay:-7.8s"/>
+<rect x="18" y="18" width="38" height="38" rx="8" fill="#1ba0d7" fill-opacity=".12" stroke="#1ba0d7" stroke-opacity=".6"/>
+<text x="37" y="41" text-anchor="middle" fill="#1ba0d7" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700">PY</text>
+<text x="66" y="33" fill="#8b949e" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="9.5" letter-spacing="1.6">CISCO NETACAD × KIET</text>
+<rect x="66" y="40" width="61" height="16" rx="3" fill="none" stroke="#30363d"/>
+<text x="97" y="51.5" text-anchor="middle" fill="#1ba0d7" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="8.5" letter-spacing="1.5">PYTHON</text>
+<text x="18" y="92" fill="#e6edf3" font-family="'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="700">Python Essentials 1</text>
+<text x="18" y="111" fill="#8b949e" font-family="'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12">Cisco Networking Academy</text>
+<rect x="18" y="124" width="234" height="1" fill="#30363d"/>
+<circle cx="22" cy="141" r="3" fill="#3fb950"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<text x="32" y="144" fill="#c9d1d9" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="9.5" letter-spacing="1">ISSUED  13 MAY 2026</text>
+<text x="18" y="159" fill="#6e7681" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="9.5" letter-spacing="1">ID  0180b090…9763</text>
+</g></g><g class="in" style="animation-delay:1.27s" transform="translate(910 340)"><g>
+<rect width="270" height="170" rx="10" fill="#161b22" stroke="#30363d"/>
+<rect x="1" y="1" width="268" height="168" rx="9" fill="url(#shade)"/>
+<rect class="chase" width="270" height="170" rx="10" pathLength="100" stroke="#1ba0d7" style="animation-delay:-9.1s"/>
+<rect x="18" y="18" width="38" height="38" rx="8" fill="#1ba0d7" fill-opacity=".12" stroke="#1ba0d7" stroke-opacity=".6"/>
+<text x="37" y="41" text-anchor="middle" fill="#1ba0d7" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700">PY</text>
+<text x="66" y="33" fill="#8b949e" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="9.5" letter-spacing="1.6">CISCO NETACAD × KIET</text>
+<rect x="66" y="40" width="61" height="16" rx="3" fill="none" stroke="#30363d"/>
+<text x="97" y="51.5" text-anchor="middle" fill="#1ba0d7" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="8.5" letter-spacing="1.5">PYTHON</text>
+<text x="18" y="92" fill="#e6edf3" font-family="'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="700">Python Essentials 2</text>
+<text x="18" y="111" fill="#8b949e" font-family="'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12">Cisco Networking Academy</text>
+<rect x="18" y="124" width="234" height="1" fill="#30363d"/>
+<circle cx="22" cy="141" r="3" fill="#3fb950"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<text x="32" y="144" fill="#c9d1d9" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="9.5" letter-spacing="1">ISSUED  13 MAY 2026</text>
+<text x="18" y="159" fill="#6e7681" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="9.5" letter-spacing="1">ID  bdc1bc1e…29d6</text>
+</g></g>
+<g class="in" style="animation-delay:1.6s" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="10" letter-spacing="3">
+<circle cx="44" cy="546" r="3.5" fill="#3fb950"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<text x="58" y="550" fill="#8b949e">AWS CREDENTIALS VERIFIABLE AT AWS.AMAZON.COM/VERIFICATION</text></g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmN2Y5ODRmMy04MjlmLTRhODUtYjIyMS03MmE3ZTBjMDI3NWQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaE8I1FWHKZSczy2srvKJuDMAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplNjY5YzUzMy01OWJjLTRlNmMtYmU0NC1lMTM2NjFlNDJhODdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoTS7kA6iXpmfANz5YPY87+wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggpqDYSUKducHlvuegi90LsyaD+qS5uYg2OfNVIEMHTqmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaJJrhTHys8kOj4Hm44Oiag0AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJa0WLL5yC33f0vkhcM7mVQTzjailJy3Ff3NiavOJOp0ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GVAAZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmY3Zjk4NGYzLTgyOWYtNGE4NS1iMjIxLTcyYTdlMGMwMjc1ZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjUzYzg2MzQ3LThhZGEtNDU0Yy1iMDg0LTk0ZmE1MDdlZjc3Y3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCmoNhJQp25weW+56CL3QuzJoP6pLm5iDY581UgQwdOqaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggMtkyH6LC5GOUiJXT2HODhha6CeghmtLuPCGqwsMwfTaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggIVkxIxY9uKZKOM7w3xRp+pGv4t6GqOVOHWBbFXOubhx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJEN/78rN2muEXk3bq0VZiI5UaEsBriVWUWu0sLus9RgDWX4yWEwoI89n2RYDiM+w5BvIdACpTGiic+4U3qjWr4=</c2pa:manifest></metadata></svg>
