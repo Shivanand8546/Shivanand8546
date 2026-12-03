@@ -34,5 +34,12 @@
 <img src="assets/t4.svg" width="100%" alt="04 Activity"/>
 <img src="assets/activity-graph.svg" width="100%" alt="Contribution activity graph, last 31 days"/>
 <img src="assets/activity.svg" width="100%" alt="GitHub activity: contribution heatmap, current and longest streak, total contributions"/>
+<img src="assets/section-certifications.svg" alt="05 Certifications" width="100%">
+
+<img src="assets/certifications-cards.svg" alt="Certifications" width="100%">
+
+<p align="center">
+  <sub>AWS credentials can be verified at <a href="https://aws.amazon.com/verification">aws.amazon.com/verification</a></sub>
+</p>
 
 <img src="assets/footer.svg" width="100%" alt="Shivanand Shukla – built with code, chai and curiosity"/>
