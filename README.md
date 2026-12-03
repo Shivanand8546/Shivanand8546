@@ -13,6 +13,7 @@
 
 <img src="assets/t1.svg" width="100%" alt="01 About"/>
 <img src="assets/about.svg" width="100%" alt="Building software, end to end. Computer Science student focused on full stack development, DevOps and computer vision. Now: dental X-ray AI with YOLOv11 and SAM. Next: Kubernetes and AWS architecture. Focus: full stack, DevOps, computer vision."/>
+<img src="assets/footer.svg" width="100%" alt="Shivanand Shukla – built with code, chai and curiosity"/>
 
 <img src="assets/stack-metro.svg" width="100%" alt="Stack as a metro map: web, AI and DevOps lines"/>
 <img src="assets/skills-radar.svg" width="100%" alt="Skills radar">
