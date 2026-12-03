@@ -44,5 +44,6 @@
   <sub>AWS credentials can be verified at <a href="https://aws.amazon.com/verification">aws.amazon.com/verification</a></sub>
 </p>
 <img src="assets/certification-timeline.svg" width="100%" alt="Certification timeline">
+<img src="assets/arcade.svg" width="100%" alt="Retro arcade scene: a pixel developer runs, jumps over bugs and collects chai"/>
 
 <img src="assets/footer.svg" width="100%" alt="Shivanand Shukla – built with code, chai and curiosity"/>
