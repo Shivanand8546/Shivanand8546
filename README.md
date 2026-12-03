@@ -16,6 +16,7 @@
 
 <img src="assets/stack-metro.svg" width="100%" alt="Stack as a metro map: web, AI and DevOps lines"/>
 <img src="assets/skills-radar.svg" width="100%" alt="Skills radar">
+<img src="assets/galaxy.svg" width="100%" alt="Animated skill galaxy: Backend, DevOps, Cloud, AI and ML orbiting a glowing core"/>
 
 <!-- 03 Work: replace the old project cards with this -->
 
